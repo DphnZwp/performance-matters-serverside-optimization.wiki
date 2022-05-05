@@ -22,3 +22,7 @@ Ik heb de homepagina en de contactpagina veranderd. Voor de homepagina heb ik ee
 ### Over ons
 ![Desktop - 7](https://user-images.githubusercontent.com/69635977/166954816-7b8fcfc3-6864-4747-809c-713f553c6b8d.png)
 
+### Contactpagina
+![Desktop - 8](https://user-images.githubusercontent.com/69635977/166965309-d73af964-22a7-4aa3-aae9-b9ff1619947a.png)
+
+
