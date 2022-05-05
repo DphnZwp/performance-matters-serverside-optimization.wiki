@@ -11,7 +11,7 @@ Ik heb de homepagina en de contactpagina veranderd. Voor de homepagina heb ik ee
 ![Desktop - 3 (6)](https://user-images.githubusercontent.com/69635977/166954644-c2177f69-2f3c-4b86-848c-238b1c11aeae.png)
 
 ### Product
-![Desktop - 4 (1)](https://user-images.githubusercontent.com/69635977/166954096-7fdd7bab-aa04-47b0-bb47-9e19651134aa.png)
+![Desktop - 4 (2)](https://user-images.githubusercontent.com/69635977/166956208-d4631ca9-7c99-46b9-8378-c67985e603e6.png)
 
 ### Services
 ![Desktop - 5](https://user-images.githubusercontent.com/69635977/166954157-4d8a92fb-a478-4de4-80d0-c03008e8d18a.png)
